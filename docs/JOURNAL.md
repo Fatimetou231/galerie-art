@@ -4,3 +4,4 @@
 |---|---|
 | 12:57 | Squelette React : header, footer, routes (/, /oeuvre/:id, /connexion, /inscription, /publier), client Supabase, vercel.json |
 | 13:00 | Page Galerie : vue artworks_feed, recherche par titre, catégories, tri, grille 3/2/1 (+ migrations de droits API) |
+| 13:00 | Page Détail : image, infos, like, favori, contact WhatsApp, redirection vers /connexion si non connecté |
