@@ -6,3 +6,4 @@
 | 13:00 | Page Galerie : vue artworks_feed, recherche par titre, catégories, tri, grille 3/2/1 (+ migrations de droits API) |
 | 13:00 | Page Détail : image, infos, like, favori, contact WhatsApp, redirection vers /connexion si non connecté |
 | 13:09 | Pages Connexion et Inscription (choix artiste / client, WhatsApp) |
+| 13:10 | Page Publier : upload de l'image dans Storage puis ajout dans artworks |
