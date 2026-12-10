@@ -547,3 +547,64 @@ select {
   font-size: 14px;
   color: var(--texte-2);
 }
+
+/* ---------- Profil artiste ---------- */
+.profil {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--bordure);
+}
+
+.avatar-vide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blanc);
+  color: var(--texte-2);
+  font-family: var(--titre);
+  font-size: 32px;
+}
+
+.profil-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 640px;
+  flex: 1;
+}
+
+.profil-infos h1,
+.profil-infos p {
+  margin: 0;
+}
+
+.profil-bio {
+  white-space: pre-line;
+}
+
+.profil-form form,
+form.profil-form {
+  margin: 8px 0 0;
+}
+
+.section-titre {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 560px) {
+  .profil {
+    flex-direction: column;
+    gap: 16px;
+  }
+}

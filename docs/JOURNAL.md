@@ -9,3 +9,4 @@
 | 13:10 | Page Publier : upload de l'image dans Storage puis ajout dans artworks |
 | 13:22 | Déploiement Vercel public : https://galerie-art-fatimetou.vercel.app |
 | 16:39 | Page Mes favoris (/favoris) + lien dans le header |
+| 16:40 | Page Profil artiste (/artiste/:id) : bio, ville, WhatsApp, œuvres, modification de son propre profil ; nom de l'artiste cliquable sur la page détail |

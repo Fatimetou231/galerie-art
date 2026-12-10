@@ -109,7 +109,7 @@ export default function Oeuvre() {
           <dl className="detail-liste">
             <dt>Artiste</dt>
             <dd>
-              {oeuvre.artist_name}
+              <Link to={`/artiste/${oeuvre.artist_id}`}>{oeuvre.artist_name}</Link>
               {oeuvre.artist_city && <span className="muted"> · {oeuvre.artist_city}</span>}
             </dd>
             {oeuvre.category_name && (
