@@ -1,0 +1,186 @@
+/* Fenn — styles simples. Palette et typographie : voir CLAUDE.md, section Design. */
+
+:root {
+  --fond: #faf8f4;
+  --blanc: #ffffff;
+  --texte: #2b2a28;
+  --texte-2: #6b6760;
+  --bordure: #e6e1d8;
+  --accent: #b5653a;
+  --accent-survol: #94502c;
+
+  --titre: 'Lora', Georgia, serif;
+  --corps: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--corps);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--titre);
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-survol);
+  text-decoration: underline;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.muted {
+  color: var(--texte-2);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--blanc);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+}
+
+.site-name {
+  font-family: var(--titre);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--texte);
+}
+
+.site-name:hover {
+  color: var(--texte);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav a {
+  color: var(--texte-2);
+}
+
+.nav a.active,
+.nav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.link-button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--texte-2);
+  cursor: pointer;
+}
+
+.link-button:hover {
+  color: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--bordure);
+  padding: 16px 0;
+  color: var(--texte-2);
+  font-size: 14px;
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--blanc);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--accent-survol);
+  border-color: var(--accent-survol);
+  color: var(--blanc);
+  text-decoration: none;
+}
+
+.btn-secondaire {
+  background: var(--blanc);
+  color: var(--texte);
+  border-color: var(--bordure);
+}
+
+.btn-secondaire:hover {
+  background: var(--blanc);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  .nav {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,27 @@
+import { Routes, Route } from 'react-router-dom'
+import Header from './components/Header'
+import Footer from './components/Footer'
+import Galerie from './pages/Galerie'
+import Oeuvre from './pages/Oeuvre'
+import Connexion from './pages/Connexion'
+import Inscription from './pages/Inscription'
+import Publier from './pages/Publier'
+
+export default function App() {
+  return (
+    <>
+      <Header />
+      <main className="container">
+        <Routes>
+          <Route path="/" element={<Galerie />} />
+          <Route path="/oeuvre/:id" element={<Oeuvre />} />
+          <Route path="/connexion" element={<Connexion />} />
+          <Route path="/inscription" element={<Inscription />} />
+          <Route path="/publier" element={<Publier />} />
+          <Route path="*" element={<p className="muted">Cette page n'existe pas.</p>} />
+        </Routes>
+      </main>
+      <Footer />
+    </>
+  )
+}
