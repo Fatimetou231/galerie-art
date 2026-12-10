@@ -1,4 +1,6 @@
 # Kit de préparation — Supabase Builder (1h20)
+
+**Site en ligne : https://galerie-art-fatimetou.vercel.app**
 **Idée :** galerie d'art communautaire pour les artistes mauritaniens (upload, likes, catégories, prix, favoris, label, contact artiste).
 **WeWeb est interdit** : le frontend est codé en React par Claude Code.
 

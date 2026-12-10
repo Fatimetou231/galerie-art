@@ -7,3 +7,4 @@
 | 13:00 | Page Détail : image, infos, like, favori, contact WhatsApp, redirection vers /connexion si non connecté |
 | 13:09 | Pages Connexion et Inscription (choix artiste / client, WhatsApp) |
 | 13:10 | Page Publier : upload de l'image dans Storage puis ajout dans artworks |
+| 13:22 | Déploiement Vercel public : https://galerie-art-fatimetou.vercel.app |
