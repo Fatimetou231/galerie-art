@@ -6,6 +6,7 @@ import Oeuvre from './pages/Oeuvre'
 import Connexion from './pages/Connexion'
 import Inscription from './pages/Inscription'
 import Publier from './pages/Publier'
+import Favoris from './pages/Favoris'
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
           <Route path="/connexion" element={<Connexion />} />
           <Route path="/inscription" element={<Inscription />} />
           <Route path="/publier" element={<Publier />} />
+          <Route path="/favoris" element={<Favoris />} />
           <Route path="*" element={<p className="muted">Cette page n'existe pas.</p>} />
         </Routes>
       </main>

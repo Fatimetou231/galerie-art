@@ -18,6 +18,7 @@ export default function Header() {
         <nav className="nav">
           <NavLink to="/" end>Galerie</NavLink>
           <NavLink to="/publier">Publier</NavLink>
+          <NavLink to="/favoris">Mes favoris</NavLink>
           {user ? (
             <button type="button" className="link-button" onClick={deconnexion}>
               Déconnexion
