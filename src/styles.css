@@ -471,3 +471,79 @@ select {
     gap: 24px;
   }
 }
+
+/* ---------- Formulaires ---------- */
+.formulaire {
+  max-width: 480px;
+}
+
+.formulaire form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px 0 16px;
+  align-items: flex-start;
+}
+
+.formulaire label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  font-weight: 600;
+}
+
+.formulaire input:not([type='radio']):not([type='file']),
+.formulaire textarea,
+.formulaire select {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--texte);
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+}
+
+.formulaire input[type='file'] {
+  font: inherit;
+  font-weight: 400;
+}
+
+.choix-role {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.choix-role legend {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.choix-role label {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  font-weight: 400;
+}
+
+.info {
+  color: var(--texte);
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+  padding: 8px 16px;
+  margin: 0;
+}
+
+.aide {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--texte-2);
+}
