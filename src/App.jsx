@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import Splash from './components/Splash'
 import Galerie from './pages/Galerie'
 import Oeuvre from './pages/Oeuvre'
 import Connexion from './pages/Connexion'
@@ -12,6 +13,7 @@ import Artiste from './pages/Artiste'
 export default function App() {
   return (
     <>
+      <Splash />
       <Header />
       <main className="container">
         <Routes>

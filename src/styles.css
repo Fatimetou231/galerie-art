@@ -608,3 +608,100 @@ form.profil-form {
     gap: 16px;
   }
 }
+
+/* Écran d'accueil (affiché à chaque chargement) */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--fond);
+  cursor: pointer;
+  transition: opacity 0.4s ease;
+}
+
+.splash-sortie {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* La peinture, pâlie dans le blanc cassé du site */
+.splash-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.38;
+}
+
+.splash-contenu {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  padding: 24px;
+}
+
+/* Le mot arabe, très grand, posé dans la peinture comme une signature */
+.splash-arabe {
+  grid-area: 1 / 1;
+  margin: 0;
+  font-family: var(--titre);
+  font-size: 180px;
+  line-height: 1;
+  color: var(--accent-survol);
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+}
+
+.splash-nom {
+  grid-area: 1 / 1;
+  align-self: center;
+  margin: 0;
+  font-family: var(--titre);
+  font-size: 64px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--texte);
+  mix-blend-mode: multiply;
+}
+
+.splash-trait {
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: 8px auto 16px;
+  background: var(--accent-survol);
+  transform-origin: left;
+  animation: splash-trait 1.2s ease-out both;
+}
+
+.splash-sous-titre {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texte);
+}
+
+@keyframes splash-trait {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (max-width: 600px) {
+  .splash-arabe { font-size: 120px; }
+  .splash-nom { font-size: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash,
+  .splash-trait {
+    transition: none;
+    animation: none;
+  }
+}
