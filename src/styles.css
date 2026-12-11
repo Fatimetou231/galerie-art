@@ -129,6 +129,13 @@ a:hover {
   gap: 24px;
 }
 
+.nav a,
+.nav .link-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .nav a {
   color: var(--texte-2);
 }
@@ -200,8 +207,14 @@ a:hover {
 }
 
 @media (max-width: 600px) {
+  .header-inner {
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
   .nav {
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 8px 16px;
   }
 }
 
