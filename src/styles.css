@@ -91,11 +91,31 @@ a:hover {
   min-height: 64px;
 }
 
+/* Logo : même composition que l'écran d'accueil, en petit */
 .site-name {
+  display: inline-grid;
+  place-items: center;
   font-family: var(--titre);
+  color: var(--texte);
+}
+
+.site-name-arabe,
+.site-name-latin {
+  grid-area: 1 / 1;
+}
+
+.site-name-arabe {
+  font-size: 44px;
+  line-height: 1;
+  color: var(--accent-survol);
+  opacity: 0.55;
+}
+
+.site-name-latin {
+  position: relative;
   font-size: 22px;
   font-weight: 600;
-  color: var(--texte);
+  letter-spacing: 0.06em;
 }
 
 .site-name:hover {
